@@ -68,6 +68,10 @@ Found a bug? [Report it](https://github.com/Saneety/cult-canvas/issues/new?templ
 
 No network requests, accounts or telemetry. The plugin reads a file outside the vault only when you pick an image from your computer to insert, and copies that image into the vault. The font ships inside the plugin.
 
+## More plugins
+
+[Cult Wide Tables](https://github.com/Saneety/cult-wide-tables) lets tables grow wider than the text, with column widths set by drag. [Cult Track Changes](https://github.com/Saneety/cult-track-changes) reviews suggested edits, table cells included.
+
 ## License
 
 [MIT](LICENSE) © 2026 Saneety. Includes [perfect-freehand](https://github.com/steveruizok/perfect-freehand) (MIT) and [Shantell Sans](https://github.com/arrowtype/shantell-sans) (SIL Open Font License 1.1, [OFL.txt](OFL.txt)).

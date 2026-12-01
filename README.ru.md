@@ -68,6 +68,10 @@
 
 Без сети, аккаунтов и телеметрии. Файл вне хранилища плагин читает, только когда ты сам выбираешь картинку с компьютера для вставки, и копирует её в хранилище. Шрифт встроен в плагин.
 
+## Другие плагины
+
+[Cult Wide Tables](https://github.com/Saneety/cult-wide-tables) - таблицы шире текста и ширина столбцов перетаскиванием. [Cult Track Changes](https://github.com/Saneety/cult-track-changes) - разбор предложенных правок, в ячейках таблиц тоже.
+
 ## Лицензия
 
 [MIT](LICENSE) © 2026 Saneety. Внутри [perfect-freehand](https://github.com/steveruizok/perfect-freehand) (MIT) и [Shantell Sans](https://github.com/arrowtype/shantell-sans) (SIL Open Font License 1.1, [OFL.txt](OFL.txt)).
